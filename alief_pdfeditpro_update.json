@@ -1,20 +1,23 @@
 {
  "product": "ALIEF_PDFEDITPRO",
- "version": "1.4.1",
- "date": "2026-11-27",
+ "version": "1.5.0",
+ "date": "2026-11-30",
  "notes": [
-  "3D Review: mode Walk / Fly (first person) - berjalan di dalam model 3D setinggi mata (default 1,60 m) untuk melihat bagian dalam secara realistis: mengikuti deck dan tangga, turun lewat bukaan, berhenti di dinding / bulkhead, bisa lewat pintu; Fly = terbang bebas",
-  "Kontrol Walk: W A S D / panah = jalan, drag mouse = melihat sekeliling, Shift = lari, Ctrl = pelan, Q / E = turun / naik, dobel-klik = berdiri di deck yang diklik, Esc = kembali ke Orbit",
-  "Panel Walk / Fly: tinggi mata, kecepatan (m/s), field of view, ikuti deck & tangga, berhenti di dinding, depth fade, lighting Interior (lampu atas + senter kepala); part yang disembunyikan tidak menghalangi jalan"
+  "Hatch (arsiran) baru di COMMENT: batas Rectangle, Ellipse, Polygon, Curve (lengkung halus melalui titik), Freehand, klik di dalam area gambar yang tertutup garis (seperti BHATCH AutoCAD) atau di dalam komentar yang sudah ada",
+  "12 pola arsiran: ANSI31, ANSI32 (steel), ANSI37 (silang), LINE, GRID, DASH, DOTS, BRICK, INSUL, CONC, SAND dan SOLID (isi penuh satu warna)",
+  "Semua warna bisa diubah di Comment Properties: warna arsiran / solid, warna dan tebal garis batas, warna latar, sudut, jarak, tebal garis, transparansi; default Multiply sehingga garis gambar tetap terlihat",
+  "Comment Properties kini auto hide seperti navigation pane: tombol di sisi kanan, panel keluar saat dibutuhkan (juga dobel-klik komentar) dan masuk lagi sendiri; pin = tetap terbuka",
+  "Stamp tanda tangan & stempel dari gambar (JPG/PNG/...): latar putih dihapus otomatis, caption, tanggal / tempat, PIN opsional; bisa di-export / import sebagai file .aliefstamps",
+  "Gambar tanda tangan disimpan hanya di komputer pengguna, tidak ikut di program maupun update"
  ],
  "min_runtime": 1,
  "packages": [
   {
    "name": "app",
-   "file": "app-1.4.1.zip",
-   "size": 7531258,
-   "sha256": "9103f7812d3c900cca3957979d01257761252007bbfcb0d2054ddc54cec238c1",
-   "url": "https://raw.githubusercontent.com/aliefen/alief-pdfeditpro-update/main/app-1.4.1.zip"
+   "file": "app-1.5.0.zip",
+   "size": 8330014,
+   "sha256": "fe83857f5f6bd858175a7e54c0b827039b360b21c8730f346fce2cdf5ae3d0c7",
+   "url": "https://raw.githubusercontent.com/aliefen/alief-pdfeditpro-update/main/app-1.5.0.zip"
   },
   {
    "name": "qtgl",
@@ -25,5 +28,5 @@
    "max_runtime": 1
   }
  ],
- "sig": "lwEt0T+zacrYnhCf5QD0JFrgk51QWOn8re6JOXVXuv/9MaajXjGoESS2ZsQKGvcItOFyJhJBds8OpEjmKIMfAA=="
+ "sig": "iiE0mGZhguzydElfGIX4t83hJxsYcsRuVTc2PICIEGruwsDwo8XykRs5x8X8DDG936QmiEwXDqhOZcargLOTCA=="
 }
