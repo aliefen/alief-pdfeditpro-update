@@ -1,23 +1,23 @@
 {
  "product": "ALIEF_PDFEDITPRO",
- "version": "1.5.0",
- "date": "2026-11-30",
+ "version": "1.5.1",
+ "date": "2026-12-09",
  "notes": [
-  "Hatch (arsiran) baru di COMMENT: batas Rectangle, Ellipse, Polygon, Curve (lengkung halus melalui titik), Freehand, klik di dalam area gambar yang tertutup garis (seperti BHATCH AutoCAD) atau di dalam komentar yang sudah ada",
-  "12 pola arsiran: ANSI31, ANSI32 (steel), ANSI37 (silang), LINE, GRID, DASH, DOTS, BRICK, INSUL, CONC, SAND dan SOLID (isi penuh satu warna)",
-  "Semua warna bisa diubah di Comment Properties: warna arsiran / solid, warna dan tebal garis batas, warna latar, sudut, jarak, tebal garis, transparansi; default Multiply sehingga garis gambar tetap terlihat",
-  "Comment Properties kini auto hide seperti navigation pane: tombol di sisi kanan, panel keluar saat dibutuhkan (juga dobel-klik komentar) dan masuk lagi sendiri; pin = tetap terbuka",
-  "Stamp tanda tangan & stempel dari gambar (JPG/PNG/...): latar putih dihapus otomatis, caption, tanggal / tempat, PIN opsional; bisa di-export / import sebagai file .aliefstamps",
-  "Gambar tanda tangan disimpan hanya di komputer pengguna, tidak ikut di program maupun update"
+  "Program selalu terbuka penuh layar (maximized) di komputer maupun laptop",
+  "Setiap dokumen dibuka dengan zoom 100 % (ukuran asli); bisa diubah di FILE > Preferences",
+  "Snapshot selalu tampil saat di-paste ke Word / Excel: satu gambar PNG (gambar garis) atau JPEG (foto) yang sudah jadi, tanpa salinan SVG / PDF (bisa diaktifkan untuk Inkscape / CorelDRAW)",
+  "Snapshot jelas dan terang dengan file kecil: 300 dpi pada ukuran di halaman, kertas putih bersih, garis tipis tetap hitam (satu halaman GA A2 sekitar 280 KB)",
+  "Snapshot langsung selebar halaman Word A4 (15,9 cm); kertas kosong di sekeliling gambar dibuang; pilihan memutar gambar landscape agar memenuhi halaman portrait",
+  "Panduan: bab 15 baru (Yang baru di versi 1.5.1)"
  ],
  "min_runtime": 1,
  "packages": [
   {
    "name": "app",
-   "file": "app-1.5.0.zip",
-   "size": 8330014,
-   "sha256": "fe83857f5f6bd858175a7e54c0b827039b360b21c8730f346fce2cdf5ae3d0c7",
-   "url": "https://raw.githubusercontent.com/aliefen/alief-pdfeditpro-update/main/app-1.5.0.zip"
+   "file": "app-1.5.1.zip",
+   "size": 8360706,
+   "sha256": "5dbab495551e51b1c4f31499a437ea0ee6c7e89eac82aaa7c9f73bf5997e2e05",
+   "url": "https://raw.githubusercontent.com/aliefen/alief-pdfeditpro-update/main/app-1.5.1.zip"
   },
   {
    "name": "qtgl",
@@ -28,5 +28,5 @@
    "max_runtime": 1
   }
  ],
- "sig": "iiE0mGZhguzydElfGIX4t83hJxsYcsRuVTc2PICIEGruwsDwo8XykRs5x8X8DDG936QmiEwXDqhOZcargLOTCA=="
+ "sig": "rs1MR2pkKY4JPenlgJ/I13DV8kivt/RK/8slxvPbr6g2IXzERzlFRP/SwA29I7zRdN7sFDQFXRuy6w+zJHUHDw=="
 }
