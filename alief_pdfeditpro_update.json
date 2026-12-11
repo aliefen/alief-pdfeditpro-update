@@ -1,23 +1,21 @@
 {
  "product": "ALIEF_PDFEDITPRO",
- "version": "1.5.1",
- "date": "2026-12-09",
+ "version": "1.5.2",
+ "date": "2026-12-11",
  "notes": [
-  "Program selalu terbuka penuh layar (maximized) di komputer maupun laptop",
-  "Setiap dokumen dibuka dengan zoom 100 % (ukuran asli); bisa diubah di FILE > Preferences",
-  "Snapshot selalu tampil saat di-paste ke Word / Excel: satu gambar PNG (gambar garis) atau JPEG (foto) yang sudah jadi, tanpa salinan SVG / PDF (bisa diaktifkan untuk Inkscape / CorelDRAW)",
-  "Snapshot jelas dan terang dengan file kecil: 300 dpi pada ukuran di halaman, kertas putih bersih, garis tipis tetap hitam (satu halaman GA A2 sekitar 280 KB)",
-  "Snapshot langsung selebar halaman Word A4 (15,9 cm); kertas kosong di sekeliling gambar dibuang; pilihan memutar gambar landscape agar memenuhi halaman portrait",
-  "Panduan: bab 15 baru (Yang baru di versi 1.5.1)"
+  "Halaman PDF langsung tampil utuh saat file dibuka, pindah halaman atau zoom - tanpa halaman putih, gambar buram atau potongan yang muncul satu per satu",
+  "Scroll lebih halus: area di sekitar tampilan disiapkan lebih dulu saat program diam",
+  "Zoom dengan roda mouse: gambar sebelumnya langsung diperbesar, lalu diganti gambar tajam sekaligus",
+  "Comment yang ditambah atau dipindah langsung tampil utuh"
  ],
  "min_runtime": 1,
  "packages": [
   {
    "name": "app",
-   "file": "app-1.5.1.zip",
-   "size": 8360706,
-   "sha256": "5dbab495551e51b1c4f31499a437ea0ee6c7e89eac82aaa7c9f73bf5997e2e05",
-   "url": "https://raw.githubusercontent.com/aliefen/alief-pdfeditpro-update/main/app-1.5.1.zip"
+   "file": "app-1.5.2.zip",
+   "size": 8369132,
+   "sha256": "81f0ad3978f525c23406140aa9cf24bac538867bd091e522d2948b46eb7f3e7a",
+   "url": "https://raw.githubusercontent.com/aliefen/alief-pdfeditpro-update/main/app-1.5.2.zip"
   },
   {
    "name": "qtgl",
@@ -28,5 +26,5 @@
    "max_runtime": 1
   }
  ],
- "sig": "rs1MR2pkKY4JPenlgJ/I13DV8kivt/RK/8slxvPbr6g2IXzERzlFRP/SwA29I7zRdN7sFDQFXRuy6w+zJHUHDw=="
+ "sig": "7P2mrvI3BkfswL11ELWEQIREA+i4+RNIzX5sLwcG8CW5s06Sjb3UbtvDk6kbrwwwNvSJSCYwr0q/Qv2j88eGAQ=="
 }
