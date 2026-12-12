@@ -1,21 +1,21 @@
 {
  "product": "ALIEF_PDFEDITPRO",
- "version": "1.5.2",
- "date": "2026-12-11",
+ "version": "1.5.3",
+ "date": "2026-12-12",
  "notes": [
-  "Halaman PDF langsung tampil utuh saat file dibuka, pindah halaman atau zoom - tanpa halaman putih, gambar buram atau potongan yang muncul satu per satu",
-  "Scroll lebih halus: area di sekitar tampilan disiapkan lebih dulu saat program diam",
-  "Zoom dengan roda mouse: gambar sebelumnya langsung diperbesar, lalu diganti gambar tajam sekaligus",
-  "Comment yang ditambah atau dipindah langsung tampil utuh"
+  "Find & Replace seperti Word / Excel (HOME / EDIT > Find & Replace, Ctrl+H): Find Next / Previous, Find All dengan daftar hasil, Replace dan Replace All; Match case, kata utuh, wildcard * dan ?, cari di isi comment, semua halaman / halaman aktif / halaman tertentu",
+  "Teks pengganti memakai font asli dokumen bila tersedia, posisi, ukuran, warna dan arah tetap; sisa kalimat ikut bergeser; Replace All dibatalkan dengan satu Ctrl+Z",
+  "File PDF yang dibuka dari Explorer langsung tampil di depan, jendela maximized, tampilan 100 %",
+  "Panduan diperbarui (bab 16)"
  ],
  "min_runtime": 1,
  "packages": [
   {
    "name": "app",
-   "file": "app-1.5.2.zip",
-   "size": 8369132,
-   "sha256": "81f0ad3978f525c23406140aa9cf24bac538867bd091e522d2948b46eb7f3e7a",
-   "url": "https://raw.githubusercontent.com/aliefen/alief-pdfeditpro-update/main/app-1.5.2.zip"
+   "file": "app-1.5.3.zip",
+   "size": 8687680,
+   "sha256": "0e1b01f6c276dacb76df120e5cc84a803570c21bb193fc67d925c1d4e8ab213d",
+   "url": "https://raw.githubusercontent.com/aliefen/alief-pdfeditpro-update/main/app-1.5.3.zip"
   },
   {
    "name": "qtgl",
@@ -26,5 +26,5 @@
    "max_runtime": 1
   }
  ],
- "sig": "7P2mrvI3BkfswL11ELWEQIREA+i4+RNIzX5sLwcG8CW5s06Sjb3UbtvDk6kbrwwwNvSJSCYwr0q/Qv2j88eGAQ=="
+ "sig": "7lgZc6l/9eYylIVNpW00Wf+4gyTqL3c7Q4Ib+DKCE2b5sBmShAMutRcB74yuv2aMdjgkal+3ORhFNGzRDd2ICQ=="
 }
