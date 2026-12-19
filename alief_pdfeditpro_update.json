@@ -1,19 +1,22 @@
 {
  "product": "ALIEF_PDFEDITPRO",
- "version": "1.5.4",
- "date": "2026-12-17",
+ "version": "1.5.5",
+ "date": "2026-12-19",
  "notes": [
-  "Perbaikan: program tertutup sendiri setiap kali Snapshot dijalankan (semua pilihan: klik halaman, area, Snapshot Current Page, Visible View, Save Snapshot As) - terjadi sejak versi 1.5.1 di Windows",
-  "Bila program pernah tertutup mendadak, keterangannya kini dicatat di crash.log (folder data program)"
+  "Area kerja lebih luas dan tampilan lebih modern: judul, tombol cepat dan tab ribbon kini satu baris; ribbon lebih rendah; tab dokumen dan status bar lebih ramping",
+  "Show Tabs Only (Ctrl+F1, dobel-klik tab, atau tombol di kanan atas): ribbon tersembunyi dan muncul di atas dokumen saat tab diklik",
+  "Full Screen (F11): hanya dokumen; bar halaman / zoom muncul di tepi atas layar, Esc untuk keluar",
+  "Ribbon yang lebih lebar dari layar digeser dengan tombol < > atau roda mouse; Show Group Labels bisa dimatikan",
+  "Panduan: bab 17"
  ],
  "min_runtime": 1,
  "packages": [
   {
    "name": "app",
-   "file": "app-1.5.4.zip",
-   "size": 8677458,
-   "sha256": "62d591661baed7c88a8a2d6ab3ec1467802d47ddf292e827cf52d09291df4641",
-   "url": "https://raw.githubusercontent.com/aliefen/alief-pdfeditpro-update/main/app-1.5.4.zip"
+   "file": "app-1.5.5.zip",
+   "size": 8968902,
+   "sha256": "1ecf5b3a0d01367d85756e4685b31858873c2c701f2dcf63cc564d321a3c9800",
+   "url": "https://raw.githubusercontent.com/aliefen/alief-pdfeditpro-update/main/app-1.5.5.zip"
   },
   {
    "name": "qtgl",
@@ -24,5 +27,5 @@
    "max_runtime": 1
   }
  ],
- "sig": "FLZkjO0as51iFlwkmGmCExUqyXYcwgh6FbUjPxwuYu9c+le0sUlWp0m2PqakPYgSlWLbPXXonAAbDhm6l3EKCg=="
+ "sig": "i5K8rCE+NwdLDDYujMInm6GxJIiTEvaxI7O1T/jYp1cHOSELs0sz2hGZG5viWdZdNBmImspBYhPe64UapqrfCw=="
 }
