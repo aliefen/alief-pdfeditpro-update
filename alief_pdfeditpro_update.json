@@ -1,22 +1,21 @@
 {
  "product": "ALIEF_PDFEDITPRO",
- "version": "1.5.5",
- "date": "2026-12-19",
+ "version": "1.5.6",
+ "date": "2026-12-29",
  "notes": [
-  "Area kerja lebih luas dan tampilan lebih modern: judul, tombol cepat dan tab ribbon kini satu baris; ribbon lebih rendah; tab dokumen dan status bar lebih ramping",
-  "Show Tabs Only (Ctrl+F1, dobel-klik tab, atau tombol di kanan atas): ribbon tersembunyi dan muncul di atas dokumen saat tab diklik",
-  "Full Screen (F11): hanya dokumen; bar halaman / zoom muncul di tepi atas layar, Esc untuk keluar",
-  "Ribbon yang lebih lebar dari layar digeser dengan tombol < > atau roda mouse; Show Group Labels bisa dimatikan",
-  "Panduan: bab 17"
+  "Perbaikan: file berisi halaman A4 dan gambar besar (booklet stabilitas, damage control booklet) tampak kosong saat dibuka karena tampilan bergeser ke kanan; kini selalu terbuka di bagian atas halaman 1",
+  "Lebih cepat: bagian halaman yang terlihat dirender sekaligus; panel samping yang tertutup tidak bekerja saat membuka file; file dari Explorer langsung diserahkan ke jendela yang sudah terbuka",
+  "Tampilan lebih cerah: area kerja terang (pilihan di File > Preferences), huruf Segoe UI Variable, tab ribbon Home / Comment / ...",
+  "Panduan: bab 18"
  ],
  "min_runtime": 1,
  "packages": [
   {
    "name": "app",
-   "file": "app-1.5.5.zip",
-   "size": 8968902,
-   "sha256": "1ecf5b3a0d01367d85756e4685b31858873c2c701f2dcf63cc564d321a3c9800",
-   "url": "https://raw.githubusercontent.com/aliefen/alief-pdfeditpro-update/main/app-1.5.5.zip"
+   "file": "app-1.5.6.zip",
+   "size": 9445303,
+   "sha256": "3cdaff20c47978e4c73c469e69a3bea5995beda4d7b3e9cbf114f929b02de133",
+   "url": "https://raw.githubusercontent.com/aliefen/alief-pdfeditpro-update/main/app-1.5.6.zip"
   },
   {
    "name": "qtgl",
@@ -27,5 +26,5 @@
    "max_runtime": 1
   }
  ],
- "sig": "i5K8rCE+NwdLDDYujMInm6GxJIiTEvaxI7O1T/jYp1cHOSELs0sz2hGZG5viWdZdNBmImspBYhPe64UapqrfCw=="
+ "sig": "0eP6IzSdaTM7pqzN1FOYqmQBKCNK07Insf0UgKmKCWkcNryYqeEP30FjlrqCjFdbbEwm7InsyzPNVT3h9k6WCw=="
 }
